@@ -1,7 +1,7 @@
 # 支持指定架构
 # --platform=linux/amd64
 
-debian:trixie-slim
+gitea/gitea
 
 aceberg/watchyourports
 alpine
@@ -19,6 +19,7 @@ coredns/coredns
 coredns/coredns:1.10.1
 coturn/coturn
 debian:bookworm
+debian:trixie-slim
 docker.io/kicbase/stable:v0.0.44@sha256:eb04641328b06c5c4a14f4348470e1046bbcf9c2cbc551486e343d3a49db557e
 dockurr/windows
 docmost/docmost
@@ -57,20 +58,20 @@ kasmweb/edge:1.16.0
 kasmweb/fedora-40-desktop:1.16.0
 kasmweb/filezilla:1.16.0
 kasmweb/terminal:1.16.0
+lfedge/ekuiper:1.7.1-alpine
 linuxserver/filezilla
 linuxserver/nextcloud
 linuxserver/openssh-server
 linuxserver/qbittorrent
 linuxserver/transmission
 linuxserver/wireguard:latest
-lfedge/ekuiper:1.7.1-alpine
 lscr.io/linuxserver/wps-office:chinese
 lscr.io/linuxserver/wps-office:latest
 m1k1o/neko:firefox
 m1k1o/neko:microsoft-edge
 machines/filestash
-mariadb:10.6
 mariadb:10.11
+mariadb:10.6
 mcuadros/ofelia
 memcached:1.6.18
 minio/minio:latest
@@ -86,9 +87,9 @@ nextcloud
 nextcloud/all-in-one:latest
 nextcloud:fpm
 nextcloud:fpm-alpine
+nginx:alpine
 nginxproxy/acme-companion
 nginxproxy/nginx-proxy:alpine
-nginx:alpine
 ngoduykhanh/wireguard-ui:latest
 node:18-alpine
 node:20-alpine
@@ -124,10 +125,10 @@ snowdreamtech/frps
 stonith404/pingvin-share
 svenstaro/miniserve
 tecnativa/docker-socket-proxy
+traefik/whoami
 traefik:v2.0
 traefik:v2.3.4
 traefik:v3.1
-traefik/whoami
 ubuntu/squid
 universonic/stable-diffusion-webui
 urlos/urlos

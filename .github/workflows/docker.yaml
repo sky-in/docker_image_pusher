@@ -30,7 +30,10 @@ jobs:
       uses: easimon/maximize-build-space@master
       with:
 
-        root-reserve-mb: 2048
+        # dockerd 在 ubuntu-latest 上使用 containerd image store：pull 写入
+        # /var/lib/containerd（在 root 分区），不是 /var/lib/docker 挂载点。
+        # 所以 root 需要预留足够空间，避免 ingest 写入时 no space left on device。
+        root-reserve-mb: 40960
         swap-size-mb: 128
         remove-dotnet: 'true'
         remove-haskell: 'true'
